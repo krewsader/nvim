@@ -1,12 +1,12 @@
 return { -- Handles Language Server installation and communication
 	{
-		"williamboman/mason.nvim",
+		"mason-org/mason.nvim",
 		config = function()
 			require("mason").setup()
 		end,
 	},
 	{
-		"williamboman/mason-lspconfig.nvim",
+		"mason-org/mason-lspconfig.nvim",
 		config = function()
 			local capabilities = vim.lsp.protocol.make_client_capabilities()
 
