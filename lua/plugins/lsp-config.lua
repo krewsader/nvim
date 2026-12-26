@@ -38,7 +38,6 @@ return { -- Handles Language Server installation and communication
 					"lua_ls",
 					"rust_analyzer",
 					"clangd",
-					"jdtls",
 				},
 				handlers = {
 					function(server_name)
